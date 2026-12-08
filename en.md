@@ -50,8 +50,8 @@ Google uses this information to deliver ads, personalize ads where permitted, me
 performance and prevent fraud and abuse. We do not receive this information in a form that
 identifies you.
 
-How Google uses information: https://policies.google.com/technologies/partner-sites
-Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses information: https://policies.google.com/technologies/partner-sites
+- Google Privacy Policy: https://policies.google.com/privacy
 
 We never pay you, or give in-game rewards, for tapping ads. Rewarded ads give their reward
 only for watching an ad you chose to watch.
