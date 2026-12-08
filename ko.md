@@ -2,7 +2,7 @@
 
 시행일: 2026년 11월 13일
 
-이 개인정보처리방침은 TryBunnyhop(이하 "개발자")이 배포하는 Android 게임 **NPC Needs Player's Click**(이하 "게임")에서
+이 개인정보처리방침은 TryBunnyhop(이하 "개발자")이 배포하는 모바일 게임 **NPC Needs Player's Click**(이하 "게임")에서
 정보가 어떻게 다뤄지는지 설명합니다.
 
 ## 1. 개발자 정보

@@ -3,7 +3,7 @@
 Effective date: November 13, 2026
 
 This Privacy Policy explains how information is handled in **NPC Needs Player's Click** (the "game"), a
-mobile game for Android by TryBunnyhop ("we", "us").
+mobile game by TryBunnyhop ("we", "us").
 
 ## 1. Who we are
 
